@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">KOK Voice Chat</string>
+    <string name="brand_title_caps">KOK VOICE CHAT</string>
+    <string name="brand_tagline">Connect • Chat • Enjoy</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="action_create_room">Create Room</string>
+    <string name="action_search_id">Search ID</string>
+    <string name="action_join_room">Join Room</string>
+    <string name="action_leave_room">Leave Room</string>
+    <string name="action_invite_friends">Invite</string>
+    <string name="action_game">Game</string>
+    <string name="action_send">Send</string>
+
+    <string name="cat_popular">Popular</string>
+    <string name="cat_new_rooms">New Rooms</string>
+    <string name="cat_recommended">Recommended</string>
+
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_continue_facebook">Continue with Facebook</string>
+    <string name="auth_continue_phone">Continue with Phone Number</string>
+    <string name="auth_local_mode_notice">Local Mode Active • Enable Firebase setup for cloud sync &amp; Google Sign-In</string>
+
+    <string name="cd_brand_logo">KOK Voice Chat logo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_mic_toggle">Toggle microphone</string>
+    <string name="cd_speaker_toggle">Toggle speaker</string>
+    <string name="cd_pick_image">Pick image</string>
+    <string name="cd_user_avatar">User avatar</string>
+    <string name="cd_room_cover">Room cover image</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "KOK Voice Chat",
+  "description": "Social voice chat rooms, real-time private messaging, and live audio communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
